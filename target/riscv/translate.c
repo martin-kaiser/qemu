@@ -898,7 +898,6 @@ static bool trans_ ## instr(DisasContext *ctx, arg_ ## instr *a) \
 TRANS_STUB(lc)
 TRANS_STUB(sc)
 TRANS_STUB(caddi)
-TRANS_STUB(scbndsi)
 #endif
 
 static void decode_opc(CPURISCVState *env, DisasContext *ctx, uint16_t opcode)
