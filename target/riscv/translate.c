@@ -248,7 +248,7 @@ static TCGv temp_new(DisasContext *ctx)
     return ctx->temp[ctx->ntemp++] = tcg_temp_new();
 }
 
-static TCGv get_gpr(DisasContext *ctx, int reg_num, DisasExtend ext)
+TCGv get_gpr(DisasContext *ctx, int reg_num, DisasExtend ext)
 {
     TCGv t;
 #ifdef TARGET_CHERI
